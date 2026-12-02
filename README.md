@@ -1,45 +1,49 @@
-<div align=center>
-  
+<div align="center">
+
 ## Hi there 👋
-HI! My name is Hyun Joon Lee working as developer. <br>
-I interested in solving algorithm. <br>
-Also, I think it is important to organize and record things. <br>
-So, I will store the coding acknwledge what i learn in this github, Even if it is of low Importance. <br>
-Thank you for visiting my github page, Happy enjoy day! :) <br>
+
+안녕하세요, **이현준(Hyun Joon Lee)**입니다.
+
+Java/Spring Boot 기반 백엔드와 사내 업무 시스템(백오피스·데이터 파이프라인)을 개발·운영하며, 배운 내용을 기록하고 정리합니다.
+
+<br/>
 
 ## Stats
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=joonda&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)<br/>
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=hjoon19)](https://solved.ac/hjoon19/) 
-<a href="[https://solved.ac/profile/hjoon19](https://solved.ac/profile/hjoon19)"><img src="https://mazandi.herokuapp.com/api?handle=hjoon19"></a>
+
+![GitHub Stats](https://github-readme-stats.shion.dev/api?username=milo-joon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+<br/>
 
 ## Tech Stacks
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
 
-## Contact
+**Backend**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hjleeeee/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hjoon767@gmail.com) 
-<!--
-**joonda/joonda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+**Frontend**
 
-Here are some ideas to get you started:
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Database & Infra**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+
+<br/>
+
+## Contact & Blog
+
+[![Blog](https://img.shields.io/badge/Blog-milo--joon.github.io-FF5722?style=for-the-badge&logo=githubpages&logoColor=white)](https://milo-joon.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hjleeeee/)
+[![Email](https://img.shields.io/badge/Email-iamhyunnyee@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamhyunnyee@gmail.com)
 
 </div>
