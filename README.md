@@ -2,7 +2,7 @@
 
 ## Hi there 👋
 
-안녕하세요, **이현준(Hyun Joon Lee)**입니다.
+안녕하세요, <strong>이현준(Hyun Joon Lee)</strong>입니다.
 
 Java/Spring Boot 기반 백엔드와 사내 업무 시스템(백오피스·데이터 파이프라인)을 개발·운영하며, 배운 내용을 기록하고 정리합니다.
 
